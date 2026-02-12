@@ -1,0 +1,17 @@
+# AutoGluon - More stable and modern AutoML framework
+# Fully compatible with Python 3.11 and macOS
+autogluon
+
+# Jupyter notebook
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Additional visualization and analysis tools
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Note: AutoGluon automatically includes:
+# - xgboost, lightgbm, catboost
+# - scikit-learn and other ML libraries
+# - All preprocessing and feature engineering tools

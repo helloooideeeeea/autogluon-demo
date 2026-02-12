@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# PyCaret specific
+logs/
+*.pkl
+*.pickle
+*.joblib
+*.sav
+
+# Model files (保存したモデルファイル)
+best_bank_marketing_model.pkl
+tuned_bank_marketing_model.pkl
+blended_bank_marketing_model.pkl
+
+# Data files (large datasets)
+*.csv
+*.xlsx
+*.parquet
+!sample_data.csv
+
+# Logs
+*.log
+
+autogluon_models_adult
