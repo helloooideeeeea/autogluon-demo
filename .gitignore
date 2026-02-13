@@ -61,3 +61,4 @@ blended_bank_marketing_model.pkl
 *.log
 
 autogluon_models_adult
+autogluon_models_automobile_price
